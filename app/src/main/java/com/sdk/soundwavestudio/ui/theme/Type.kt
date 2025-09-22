@@ -15,7 +15,6 @@ val InterFontFamily = FontFamily(
     Font(R.font.inter_bold, FontWeight.Bold)
 )
 
-// Typography set
 val Typography = Typography(
     displayLarge = TextStyle(
         fontFamily = InterFontFamily,

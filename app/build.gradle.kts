@@ -51,6 +51,14 @@ android {
 }
 
 dependencies {
+
+    implementation("com.google.code.gson:gson:2.13.2")
+
+
+    implementation("androidx.room:room-runtime:2.8.0")
+    implementation("androidx.room:room-ktx:2.8.0")
+    kapt("androidx.room:room-compiler:2.8.0")
+
     implementation("com.google.android.gms:play-services-ads:24.6.0")
 
 
