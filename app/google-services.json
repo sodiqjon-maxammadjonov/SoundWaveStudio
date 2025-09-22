@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "529594990247",
+    "project_id": "soundwavestudio-90f52",
+    "storage_bucket": "soundwavestudio-90f52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529594990247:android:146c1a9ee84a515c32e582",
+        "android_client_info": {
+          "package_name": "com.sdk.soundwavestudio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1dXgBgrbcxdIB-fRr_PEK_V1LKMOrLnc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
