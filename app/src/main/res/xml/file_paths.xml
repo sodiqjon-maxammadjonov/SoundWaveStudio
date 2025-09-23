@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Internal storage recordings directory -->
+    <files-path name="recordings" path="recordings/" />
 
-</PreferenceScreen>
+    <!-- Cache directory for temporary files -->
+    <cache-path name="temp" path="temp/" />
+
+    <!-- External files directory -->
+    <external-files-path name="external_recordings" path="recordings/" />
+
+    <!-- External cache directory -->
+    <external-cache-path name="external_temp" path="temp/" />
+</paths>

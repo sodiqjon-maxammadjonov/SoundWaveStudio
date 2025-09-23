@@ -39,11 +39,18 @@ enum class AudioCategory(val displayName: String, val iconRes: String) {
  * Audio effects that can be applied
  */
 @Parcelize
-data class AudioEffect(
+open class AudioEffect(
     val type: EffectType,
-    val intensity: Float = 1.0f, // 0.0 to 2.0
+    val intensity: Float = 1.0f,
     val isEnabled: Boolean = true
-) : Parcelable
+) : Parcelable {
+    fun copy(
+        type: EffectType = this.type,
+        intensity: Float = this.intensity,
+        isEnabled: Boolean = this.isEnabled
+    ) = AudioEffect(type, intensity, isEnabled)
+}
+
 
 enum class EffectType(val displayName: String, val description: String) {
     PITCH_HIGH("High Pitch", "Makes voice higher"),
